@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b16">
+  <title>FrontendIQ — Master Frontend Development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <section id="welcome" class="welcome-screen">
+    <nav class="welcome-nav">
+      <a class="brand" href="#"><span class="brand-icon">F</span> Frontend<span class="brand-accent">IQ</span></a>
+      <span class="nav-tag">YOUR FRONTEND JOURNEY STARTS HERE</span>
+    </nav>
+
+    <main class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> THE INTERACTIVE FRONTEND LEARNING PLATFORM</div>
+        <h1>Don't just learn code.<br><span class="gradient-text">Build your future.</span></h1>
+        <p class="hero-description">Master HTML, CSS, JavaScript, React and modern frontend development through interactive lessons, smart quizzes and fun coding challenges.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="start-learning">Start Learning <span>→</span></button>
+          <div class="hero-proof"><div class="proof-avatars"><i>H</i><i>C</i><i>J</i></div><span>Learn. Practice. Improve.</span></div>
+        </div>
+        <div class="hero-stats">
+          <div><strong>20</strong><span>Learning modules</span></div>
+          <div><strong>200+</strong><span>Quiz questions</span></div>
+          <div><strong>100%</strong><span>Hands-on practice</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="floating-chip chip-html">HTML5</div>
+        <div class="floating-chip chip-css">CSS3</div>
+        <div class="floating-chip chip-js">JS</div>
+        <div class="floating-chip chip-react">React</div>
+        <div class="code-window">
+          <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>your-future.jsx</span><span class="window-status">● LIVE</span></div>
+          <div class="code-content">
+            <p><span class="code-muted">01</span> <span class="code-purple">const</span> <span class="code-blue">developer</span> = {`{`}</p>
+            <p><span class="code-muted">02</span> &nbsp; name: <span class="code-green">'You'</span>,</p>
+            <p><span class="code-muted">03</span> &nbsp; skills: [</p>
+            <p><span class="code-muted">04</span> &nbsp;&nbsp; <span class="code-green">'HTML'</span>, <span class="code-green">'CSS'</span>,</p>
+            <p><span class="code-muted">05</span> &nbsp;&nbsp; <span class="code-green">'JavaScript'</span>,</p>
+            <p><span class="code-muted">06</span> &nbsp;&nbsp; <span class="code-green">'React'</span></p>
+            <p><span class="code-muted">07</span> &nbsp; ],</p>
+            <p><span class="code-muted">08</span> &nbsp; goal: <span class="code-green">'Frontend Pro'</span>,</p>
+            <p><span class="code-muted">09</span> &nbsp; learning: <span class="code-orange">true</span></p>
+            <p><span class="code-muted">10</span> {`}`};</p>
+            <div class="code-success"><span>✓</span> Your journey is ready to compile.</div>
+          </div>
+        </div>
+        <div class="floating-card floating-progress"><span class="mini-icon">⚡</span><div><strong>Keep growing!</strong><small>Every question counts.</small></div></div>
+        <div class="floating-card floating-level"><span class="level-star">✦</span><div><strong>Level 01</strong><small>Future developer</small></div></div>
+      </div>
+    </main>
+    <div class="hero-bottom"><span>DESIGNED FOR CURIOUS MINDS</span><span>LEARN AT YOUR OWN PACE · BUILD REAL SKILLS</span></div>
+  </section>
+
+  <div id="app" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand sidebar-brand" href="#"><span class="brand-icon">F</span> Frontend<span class="brand-accent">IQ</span></a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="side-nav">
+        <button class="nav-item active" data-view="dashboard"><span>▦</span> Dashboard</button>
+        <button class="nav-item" data-view="topics"><span>◈</span> Learn topics</button>
+        <button class="nav-item" data-view="quiz"><span>✎</span> Quiz arena</button>
+        <button class="nav-item" data-view="game"><span>♜</span> Bug hunt game</button>
+        <button class="nav-item" data-view="interview"><span>◎</span> Interview prep</button>
+        <button class="nav-item" data-view="roadmap"><span>⌁</span> Learning roadmap</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-motivation"><span>✦</span><strong>Small steps.</strong><p>Big developer energy. Keep showing up!</p></div>
+        <div class="profile-mini"><div class="profile-avatar">Y</div><div><strong>Future Developer</strong><small>Frontend learner</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <div><span class="topbar-greeting">YOUR LEARNING SPACE</span><h2 id="page-title">Dashboard</h2></div>
+        <div class="topbar-right"><div class="xp-pill">⚡ <strong id="top-xp">0 XP</strong></div><div class="top-avatar">Y</div></div>
+      </header>
+
+      <section id="view-dashboard" class="view active">
+        <div class="welcome-banner">
+          <div><span class="banner-kicker">YOUR NEXT CHAPTER STARTS NOW</span><h1>Welcome back, <span class="gradient-text">developer!</span></h1><p>One lesson, one challenge, one step closer to your goal.</p><button class="banner-btn" data-action="continue">Continue learning →</button></div>
+          <div class="banner-art"><div class="banner-ring"></div><div class="banner-symbol">&lt;/&gt;</div><span class="banner-spark spark-a">✦</span><span class="banner-spark spark-b">✧</span></div>
+        </div>
+        <div class="section-heading"><div><span class="section-kicker">YOUR PERFORMANCE</span><h2>Learning overview</h2></div><span class="muted-label">TRACK YOUR GROWTH</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Total XP</span><span class="stat-icon purple">⚡</span></div><strong id="stat-xp">0</strong><small>Keep earning points</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Quizzes completed</span><span class="stat-icon blue">✎</span></div><strong id="stat-quizzes">0</strong><small>Knowledge in action</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Topics explored</span><span class="stat-icon green">◈</span></div><strong id="stat-topics">0/20</strong><small>Your learning journey</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Best game score</span><span class="stat-icon orange">♜</span></div><strong id="stat-game">0</strong><small>Bug Hunt high score</small></article>
+        </div>
+        <div class="dashboard-grid">
+          <section class="panel progress-panel"><div class="panel-heading"><div><span class="section-kicker">YOUR JOURNEY</span><h3>Overall progress</h3></div><span id="progress-percent" class="progress-number">0%</span></div><div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div><p id="progress-caption" class="muted-text">Start your first topic to begin tracking your progress.</p><div class="progress-foot"><span>🚀 Keep moving forward</span><span id="progress-count">0 / 20 topics</span></div></section>
+          <section class="panel quick-panel"><span class="section-kicker">QUICK ACCESS</span><h3>What will you do today?</h3><button class="quick-action" data-view="topics"><span class="quick-symbol purple">⌘</span><span><strong>Explore topics</strong><small>Learn a new concept</small></span><b>→</b></button><button class="quick-action" data-view="game"><span class="quick-symbol orange">♜</span><span><strong>Play Bug Hunt</strong><small>Test your coding instincts</small></span><b>→</b></button><button class="quick-action" data-view="interview"><span class="quick-symbol blue">◎</span><span><strong>Prepare for interviews</strong><small>Practice common questions</small></span><b>→</b></button></section>
+        </div>
+        <div class="section-heading"><div><span class="section-kicker">YOUR CURRICULUM</span><h2>Continue exploring</h2></div><button class="text-btn" data-view="topics">View all topics →</button></div>
+        <div id="dashboard-topics" class="topic-grid"></div>
+      </section>
+
+      <section id="view-topics" class="view">
+        <div class="page-intro"><span class="section-kicker">LEARN BY BUILDING</span><h1>Explore frontend <span class="gradient-text">topics.</span></h1><p>Choose a topic, understand the fundamentals and test your knowledge.</p></div>
+        <div class="filter-row"><input id="topic-search" type="search" placeholder="Search topics..." aria-label="Search topics"><span class="muted-label">20 MODULES · BEGINNER TO ADVANCED</span></div>
+        <div id="all-topics" class="topic-grid"></div>
+      </section>
+
+      <section id="view-quiz" class="view">
+        <div class="page-intro"><span class="section-kicker">TEST YOUR KNOWLEDGE</span><h1>Welcome to the <span class="gradient-text">Quiz Arena.</span></h1><p>Pick a topic and challenge yourself with 10 questions.</p></div>
+        <div id="quiz-selection" class="quiz-selection"></div>
+        <div id="quiz-play" class="panel quiz-play hidden"></div>
+        <div id="quiz-result" class="panel quiz-result hidden"></div>
+      </section>
+
+      <section id="view-game" class="view">
+        <div class="page-intro"><span class="section-kicker">PLAY · THINK · DEBUG</span><h1>Welcome to <span class="gradient-text">Bug Hunt.</span></h1><p>Find the bug, choose the fix and collect XP. Five challenges stand between you and victory.</p></div>
+        <div class="game-layout">
+          <div class="game-main panel">
+            <div class="game-top"><span class="game-label">⚡ DEBUGGING CHALLENGE</span><span id="game-round">ROUND 1 / 5</span></div>
+            <div class="game-progress"><div id="game-progress-fill"></div></div>
+            <div id="game-content"><div class="game-start-icon">⌘</div><h2>Ready to hunt some bugs?</h2><p>Read each code snippet carefully. Find the issue and select the correct fix.</p><button class="primary-btn" id="game-start">Start Bug Hunt →</button></div>
+          </div>
+          <aside class="game-aside panel"><span class="section-kicker">YOUR GAME STATS</span><div class="game-stat"><span>Current score</span><strong id="game-score">0</strong></div><div class="game-stat"><span>XP reward</span><strong id="game-xp">+0 XP</strong></div><div class="game-stat"><span>Best score</span><strong id="game-best">0</strong></div><div class="game-tip"><span>💡 PRO TIP</span><p>Read the code twice before choosing. Debugging is about understanding, not guessing.</p></div></aside>
+        </div>
+      </section>
+
+      <section id="view-interview" class="view">
+        <div class="page-intro"><span class="section-kicker">GET INTERVIEW READY</span><h1>Think like a <span class="gradient-text">developer.</span></h1><p>Practice important frontend questions with clear explanations.</p></div>
+        <div class="filter-row"><input id="interview-search" type="search" placeholder="Search interview questions..." aria-label="Search interview questions"></div>
+        <div id="interview-list" class="interview-list"></div>
+      </section>
+
+      <section id="view-roadmap" class="view">
+        <div class="page-intro"><span class="section-kicker">YOUR LEARNING BLUEPRINT</span><h1>The frontend <span class="gradient-text">roadmap.</span></h1><p>Follow a practical sequence from web fundamentals to modern frontend skills.</p></div>
+        <div id="roadmap-list" class="roadmap-list"></div>
+      </section>
+      <footer class="app-footer">Built for curious minds. <span>Keep learning. Keep building. ✦</span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
